@@ -1,0 +1,69 @@
+/* Disk B support site: the game's console look, as plain readable pages. */
+@font-face { font-family: VT323; src: url('fonts/vt323.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Share Tech Mono'; src: url('fonts/share-tech-mono.woff2') format('woff2'); font-display: swap; }
+
+:root {
+  color-scheme: dark;
+  --bg: #070b09;
+  --panel: #0d1410;
+  --line: #22382a;
+  --ink: #cfe9c9;
+  --dim: #8fae8a;
+  --g: #5cff6a;
+  --o: #ef9a3c;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at 30% 10%, #141e18, var(--bg) 70%) fixed;
+  color: var(--ink);
+  font: 17px/1.6 'Share Tech Mono', ui-monospace, monospace;
+}
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+header img { width: 72px; height: 72px; border-radius: 16px; box-shadow: 0 0 24px #5cff6a33; }
+header .brand { font: 44px/1 VT323, monospace; color: var(--g); text-shadow: 0 0 12px #5cff6a66; text-decoration: none; }
+header .eyebrow { display: block; white-space: nowrap; font-size: 11px; letter-spacing: 0.18em; color: var(--dim); text-transform: uppercase; }
+
+nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 28px; }
+nav a {
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--dim);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+nav a[aria-current] { color: var(--g); border-color: #5cff6a88; }
+
+h1, h2 { font-family: VT323, monospace; font-weight: 400; color: var(--g); letter-spacing: 0.04em; }
+h1 { font-size: 40px; line-height: 1.1; margin: 0 0 8px; }
+h2 { font-size: 28px; line-height: 1.2; margin: 36px 0 8px; }
+p, li { color: var(--ink); }
+.meta { color: var(--dim); font-size: 14px; margin-top: 0; }
+a { color: var(--g); }
+strong { color: #eaffe6; font-weight: 400; }
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin: 18px 0;
+}
+.card p:first-child { margin-top: 0; }
+.card p:last-child { margin-bottom: 0; }
+.mail { font-size: 20px; }
+
+details { border-top: 1px solid var(--line); padding: 12px 0; }
+details:last-of-type { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; color: #eaffe6; }
+summary::marker { color: var(--g); }
+details p { margin: 8px 0 0; }
+
+footer { margin-top: 48px; color: var(--dim); font-size: 13px; }
