@@ -59,6 +59,19 @@ strong { color: #eaffe6; font-weight: 400; }
 .card p:first-child { margin-top: 0; }
 .card p:last-child { margin-bottom: 0; }
 .mail { font-size: 20px; }
+.get {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid #5cff6a88;
+  border-radius: 8px;
+  background: #5cff6a14;
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: 0 0 16px #5cff6a22;
+}
+.get:hover { background: #5cff6a26; }
 
 details { border-top: 1px solid var(--line); padding: 12px 0; }
 details:last-of-type { border-bottom: 1px solid var(--line); }
